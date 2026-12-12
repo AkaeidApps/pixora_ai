@@ -45,7 +45,7 @@ class BrandMark extends StatelessWidget {
           mainAxisSize: MainAxisSize.min,
           children: [
             Text(
-              'PhotoRo',
+              'PhotoRoom',
               style: TextStyle(
                 color: light ? Colors.white : PixoraColors.ink,
                 fontSize: 18,
